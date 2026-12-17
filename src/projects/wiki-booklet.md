@@ -11,7 +11,7 @@ filters:
   - Website
 cover:
   type: image
-  src: /assets/wiki-b-c.jpg
+  src: /assets/wiki-b0c.jpg
 project_links:
   - label: Visit wiki-Booklet here
     url: http://wiki.rasim.run/
