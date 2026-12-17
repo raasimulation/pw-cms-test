@@ -15,5 +15,37 @@ cover:
 project_links:
   - label: Visit wiki-Booklet here
     url: http://wiki.rasim.run/
-media: []
+media:
+  - type: image
+    src: /assets/wb-1.png
+    autoplay: true
+    muted: true
+    loop: true
+    playsinline: true
+    controls: false
+    volume: null
+  - type: image
+    src: /assets/wb-2.png
+    autoplay: true
+    muted: true
+    loop: true
+    playsinline: true
+    controls: false
+    volume: null
+  - type: image
+    src: /assets/wb-v.mp4
+    autoplay: true
+    muted: true
+    loop: true
+    playsinline: true
+    controls: false
+    volume: null
+  - type: image
+    src: /assets/wb-v2.mp4
+    autoplay: true
+    muted: true
+    loop: true
+    playsinline: true
+    controls: false
+    volume: null
 ---
