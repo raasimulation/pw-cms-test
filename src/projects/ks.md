@@ -27,6 +27,22 @@ media:
     playsinline: true
     controls: false
     volume: null
+  - type: image
+    src: /assets/ks-5 (2).mp4
+    autoplay: true
+    muted: true
+    loop: true
+    playsinline: true
+    controls: false
+    volume: null
+  - type: image
+    src: /assets/ks-4.jpg
+    autoplay: true
+    muted: true
+    loop: true
+    playsinline: true
+    controls: false
+    volume: null
   - type: video
     src: /assets/ks-cover.webm
     autoplay: true
@@ -35,14 +51,6 @@ media:
     playsinline: true
     controls: false
     volume: null
-  - type: video
-    src: /assets/ks1.webm
-    autoplay: true
-    muted: false
-    loop: true
-    playsinline: true
-    controls: true
-    volume: 0.08
 ---
 
 Mobilizing Citizenship (MC) was an educational and research project held at Kunsthall
