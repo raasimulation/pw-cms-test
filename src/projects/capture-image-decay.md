@@ -16,5 +16,13 @@ cover:
 project_links:
   - label: Visit class website here
     url: http://decay.cam/
-media: []
+media:
+  - type: image
+    src: /assets/cid-web-rec.mp4
+    autoplay: true
+    muted: true
+    loop: true
+    playsinline: true
+    controls: false
+    volume: null
 ---
