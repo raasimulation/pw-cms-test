@@ -13,7 +13,7 @@ filters:
   - Poster
 cover:
   type: image
-  src: /assets/vcuq-cover.webp
+  src: /assets/df-c.gif
 project_links: []
 media:
   - type: video
