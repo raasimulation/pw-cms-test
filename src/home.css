@@ -71,7 +71,7 @@ a {
 .grid {
   display: grid;
   width: 100%;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0;
 }
 
@@ -79,7 +79,7 @@ a {
   position: relative;
   display: block;
   min-width: 0;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 3 / 4;
   overflow: hidden;
   color: white;
   text-decoration: none;
