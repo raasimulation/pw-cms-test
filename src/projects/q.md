@@ -33,6 +33,14 @@ media:
     controls: false
     volume: null
   - type: image
+    src: /assets/df-5.jpg
+    autoplay: true
+    muted: true
+    loop: true
+    playsinline: true
+    controls: false
+    volume: null
+  - type: image
     src: /assets/vcuq6.webp
     autoplay: true
     muted: true
