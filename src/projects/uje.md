@@ -13,7 +13,7 @@ filters:
   - Poster
 cover:
   type: image
-  src: /assets/uje.webp
+  src: /assets/gp-c-j.jpg
 project_links: []
 media:
   - type: image
@@ -39,6 +39,14 @@ media:
     loop: true
     playsinline: true
     controls: true
+    volume: null
+  - type: image
+    src: /assets/gp-4.jpg
+    autoplay: true
+    muted: true
+    loop: true
+    playsinline: true
+    controls: false
     volume: null
   - type: image
     src: /assets/uje2.webp
