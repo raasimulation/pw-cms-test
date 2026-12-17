@@ -2,7 +2,7 @@
 title: wiki-Booklet
 home_title: wiki-Booklet
 year: '2026'
-order: 999
+order: 1
 listed: true
 detail_enabled: true
 coming_soon: false
