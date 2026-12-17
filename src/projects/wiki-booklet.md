@@ -14,6 +14,6 @@ cover:
   src: /assets/wiki-b-c.jpg
 project_links:
   - label: Visit wiki-Booklet here
-    url: wiki.rasim.run
+    url: http://wiki.rasim.run/
 media: []
 ---
