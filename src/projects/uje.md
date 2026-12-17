@@ -17,7 +17,7 @@ cover:
 project_links: []
 media:
   - type: image
-    src: /assets/uje.webp
+    src: /assets/gp-3.jpg
     autoplay: true
     muted: true
     loop: true
@@ -25,55 +25,15 @@ media:
     controls: false
     volume: null
   - type: image
-    src: /assets/uje7.webp
+    src: /assets/uje7.jpeg
     autoplay: true
     muted: true
     loop: true
     playsinline: true
     controls: false
-    volume: null
-  - type: video
-    src: /assets/uje6.webm
-    autoplay: true
-    muted: true
-    loop: true
-    playsinline: true
-    controls: true
     volume: null
   - type: image
     src: /assets/gp-4.jpg
-    autoplay: true
-    muted: true
-    loop: true
-    playsinline: true
-    controls: false
-    volume: null
-  - type: image
-    src: /assets/uje2.webp
-    autoplay: true
-    muted: true
-    loop: true
-    playsinline: true
-    controls: false
-    volume: null
-  - type: image
-    src: /assets/uje3.webp
-    autoplay: true
-    muted: true
-    loop: true
-    playsinline: true
-    controls: false
-    volume: null
-  - type: image
-    src: /assets/uje4.webp
-    autoplay: true
-    muted: true
-    loop: true
-    playsinline: true
-    controls: false
-    volume: null
-  - type: image
-    src: /assets/uje5.webp
     autoplay: true
     muted: true
     loop: true
