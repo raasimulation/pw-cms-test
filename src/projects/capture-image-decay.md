@@ -12,7 +12,7 @@ filters:
   - Video
 cover:
   type: video
-  src: /assets/cid-c.gif
+  src: /assets/cid-c.webm
 project_links:
   - label: Visit class website here
     url: http://decay.cam/
