@@ -12,7 +12,7 @@ filters:
   - Website
 cover:
   type: image
-  src: /assets/ff-cover.webp
+  src: /assets/ff-c.jpg
 project_links: []
 media: []
 ---
