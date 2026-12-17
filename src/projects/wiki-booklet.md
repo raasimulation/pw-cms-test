@@ -25,14 +25,6 @@ media:
     controls: false
     volume: null
   - type: image
-    src: /assets/wb-2.png
-    autoplay: true
-    muted: true
-    loop: true
-    playsinline: true
-    controls: false
-    volume: null
-  - type: image
     src: /assets/wb-v.mp4
     autoplay: true
     muted: true
