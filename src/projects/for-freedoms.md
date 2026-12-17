@@ -55,4 +55,16 @@ media:
     playsinline: true
     controls: false
     volume: null
+  - type: video
+    src: /assets/ff-9.mp4
+    autoplay: true
+    muted: true
+    loop: true
+    playsinline: true
+    controls: false
+    volume: null
 ---
+
+Working with For Freedoms ,an artist-run platform for civic engagement, I've designed and built a modular public-facing archive for their 20th anniversary. Meeting in the middle, activation cards act as joining and converging points in the ever changing landscape of United States. 
+
+Designed in Figma, developed in Webflow.
